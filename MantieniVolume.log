@@ -1,0 +1,83 @@
+﻿2026-05-05 22:14:23 [+] AVVIO      Microfono: <sconosciuto> | Target: 100% | Intervallo base: 5s
+2026-05-05 22:14:23 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:14:33 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:14:43 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:14:53 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:15:03 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:15:13 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:15:23 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:15:33 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:15:43 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:15:53 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:16:03 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:16:13 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:16:23 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:16:33 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:16:43 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:16:53 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:17:03 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:17:13 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:17:23 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:17:33 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:17:43 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:17:53 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:18:03 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:18:14 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:18:24 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:18:34 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:18:44 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:18:54 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:19:04 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:19:14 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:19:24 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:19:34 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:19:44 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:19:54 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:20:04 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:20:14 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:20:24 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:20:34 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:20:44 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:20:54 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:21:04 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:21:14 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:21:24 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:21:34 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:21:44 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:21:54 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:22:04 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:22:14 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:22:24 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:22:34 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:22:44 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:22:54 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:23:04 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:23:14 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:23:24 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:23:34 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:23:44 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:23:54 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:24:04 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:24:14 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:24:24 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:24:34 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:24:44 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:24:54 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:25:04 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:25:14 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:25:24 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:25:34 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:25:44 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:25:54 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:26:04 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:26:14 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:26:24 [X] ERRORE     Unable to cast object of type 'MicFixer.MMDeviceEnumerator' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:26:34 [.] STOP       Cicli totali: 0 | Correzioni: 0 | Uptime: 00:12:11
+2026-05-05 22:26:49 [+] AVVIO      Microfono: <sconosciuto> | Target: 100% | Intervallo base: 5s
+2026-05-05 22:26:49 [X] ERRORE     Unable to cast object of type 'System.__ComObject' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:26:59 [X] ERRORE     Unable to cast object of type 'System.__ComObject' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:27:09 [X] ERRORE     Unable to cast object of type 'System.__ComObject' to type 'CoreAudioApi._MMDeviceEnumerator'.
+2026-05-05 22:27:18 [.] STOP       Cicli totali: 0 | Correzioni: 0 | Uptime: 00:00:28
+2026-05-05 23:01:57 [+] AVVIO      Microfono: Microphone (2- Trust GXT 232 Microphone ) | Target: 100% | Intervallo base: 5s
+2026-05-05 23:02:37 [.] STOP       Cicli totali: 7 | Correzioni: 0 | Uptime: 00:00:39
+2026-05-05 23:30:32 [+] AVVIO      Microfono: Microphone (2- Trust GXT 232 Microphone ) | Target: 100% | Intervallo base: 5s
