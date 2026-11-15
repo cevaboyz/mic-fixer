@@ -1,0 +1,23 @@
+# Runtime data and local verification artifacts
+*.log
+*.log.*
+*.csv
+preferences*.ini
+*.tmp
+*.pdb
+*.dll
+MicFixer-build-*.exe
+
+# Local machine / editor files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+bin/
+obj/
